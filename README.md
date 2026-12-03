@@ -24,7 +24,7 @@
 ### 🛠️ Tecnologias & Ferramentas
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=js,html,css,py,mysql,git,github,vscode,arduino" />
+  <img src="https://skillicons.dev/icons?i=js,html,css,py,mysql,git,github,vscode,arduino,bash,linux,nodejs" />
 </p>
 
 ---
